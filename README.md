@@ -1,8 +1,12 @@
 # Pages publiques pour Google
 
-Copie des pages publiées sur GitHub Pages (dépôt public séparé `Kinendiaye16/ndiaye-solution-site`) :
-https://kinendiaye16.github.io/ndiaye-solution-site/
+Pages publiées sur GitHub Pages (dépôt public séparé `fly2thedreamofficiel-hub/ndiaye-solution-site`) :
+https://fly2thedreamofficiel-hub.github.io/ndiaye-solution-site/
 
 Elles sont exigées par Google pour passer l'app OAuth « en production » (page d'accueil, règles de
-confidentialité, conditions d'utilisation, domaine autorisé `kinendiaye16.github.io`). Une modification
-ici doit être reportée à la main dans ce dépôt public.
+confidentialité, conditions d'utilisation, domaine autorisé `fly2thedreamofficiel-hub.github.io`).
+
+Publier une modification (depuis la racine du dépôt principal) :
+
+    git subtree split --prefix site-google -b site-pages
+    git push site site-pages:main
